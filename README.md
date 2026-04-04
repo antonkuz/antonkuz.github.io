@@ -1,1 +1,1 @@
-https://antonkuz.github.io/
+https://antonkuz.net
