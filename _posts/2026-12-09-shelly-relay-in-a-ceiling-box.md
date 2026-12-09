@@ -30,7 +30,7 @@ The Shelly 1 Mini's relay is a **dry contact**. The relay closes a circuit betwe
 So hot has to go to **both** `L` and `I`. I used a 3-port WAGO with the incoming hot and two short jumpers. `O` goes to the light's hot, and the neutrals are spliced together with a jumper to `N`. `SW` stays empty.
 
 <p><img src="/assets/img/shelly-ceiling/wiring.svg" width="600" alt="Wiring diagram: line hot splices to Shelly L and I, Shelly O to the lamp, neutral spliced to Shelly N and the lamp; SW empty; wireless button paired to the Shelly"><br>
-<small>Terminals in the order they appear on the device: SW, O, I, L, N.</small></p>
+<small>Figure 1: Wiring. Terminals in the order they appear on the device: SW, O, I, L, N.</small></p>
 
 ## Bench test first
 
