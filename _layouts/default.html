@@ -1,19 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
-    <meta name="description" content="{{ page.description | default: site.description }}">
-    <link rel="stylesheet" href="/assets/css/site.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} - {% endif %}{{ site.title }}</title>
+<link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-    <header class="site-header">
-        <a href="/">antonkuz.net</a>
-        <nav><a href="/blog/">Blog</a></nav>
-    </header>
-    <main>
+<p><a href="/">Home</a> | <a href="/blog/">Blog</a></p>
+<hr>
 {{ content }}
-    </main>
+<hr>
+<p><small>Last updated {{ site.time | date: "%B %-d, %Y" }}.</small></p>
 </body>
 </html>

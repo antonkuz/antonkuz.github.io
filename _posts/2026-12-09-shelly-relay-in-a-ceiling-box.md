@@ -29,19 +29,15 @@ The Shelly 1 Mini's relay is a **dry contact**. The relay closes a circuit betwe
 
 So hot has to go to **both** `L` and `I`. I used a 3-port WAGO with the incoming hot and two short jumpers. `O` goes to the light's hot, and the neutrals are spliced together with a jumper to `N`. `SW` stays empty.
 
-<figure class="diagram">
-  <img src="/assets/img/shelly-ceiling/wiring.svg" alt="Wiring diagram: line hot splices to Shelly L and I, Shelly O to the lamp, neutral spliced to Shelly N and the lamp; SW empty; wireless button paired to the Shelly">
-  <figcaption>Terminals in the order they appear on the device: SW, O, I, L, N.</figcaption>
-</figure>
+<p><img src="/assets/img/shelly-ceiling/wiring.svg" width="600" alt="Wiring diagram: line hot splices to Shelly L and I, Shelly O to the lamp, neutral spliced to Shelly N and the lamp; SW empty; wireless button paired to the Shelly"><br>
+<small>Terminals in the order they appear on the device: SW, O, I, L, N.</small></p>
 
 ## Bench test first
 
 Before getting on a ladder, I built the whole circuit on a table: a cord, a porcelain keyless socket, two WAGOs and the Shelly. I paired the button and checked that the light switched, that the app saw the relay, and that the button worked. It's much easier to sort out pairing or a wiring mistake at a table than with your arms over your head.
 
-<div class="photos">
-  <figure><img src="/assets/img/shelly-ceiling/bench-top.jpg" alt="Bench test from above: cord, two WAGO connectors, Shelly 1 Mini Gen4 and a porcelain lamp socket"></figure>
-  <figure><img src="/assets/img/shelly-ceiling/bench-angle.jpg" alt="Bench test at an angle, showing the jumpers from the hot WAGO into the Shelly"></figure>
-</div>
+<p><img src="/assets/img/shelly-ceiling/bench-top.jpg" width="320" alt="Bench test from above: cord, two WAGO connectors, Shelly 1 Mini Gen4 and a porcelain lamp socket">
+<img src="/assets/img/shelly-ceiling/bench-angle.jpg" width="320" alt="Bench test at an angle, showing the jumpers from the hot WAGO into the Shelly"></p>
 
 The white wire with black tape is the cord's hot, re-marked so it's never mistaken for a neutral.
 
@@ -51,10 +47,8 @@ The ceiling was less tidy than the bench. The old metal box had more cables than
 
 Once the feed hot and neutral were identified, the install matched the bench test, with bigger WAGOs to take the extra conductors.
 
-<figure>
-  <img src="/assets/img/shelly-ceiling/ceiling-box.jpg" alt="Shelly 1 Mini Gen4 hanging from an old metal ceiling box with cloth-insulated wiring, WAGO connectors and a capped old wire">
-  <figcaption>The old cloth-insulated wiring, the capped leftover from the switch loop, and the Shelly before it's tucked in.</figcaption>
-</figure>
+<p><img src="/assets/img/shelly-ceiling/ceiling-box.jpg" width="400" alt="Shelly 1 Mini Gen4 hanging from an old metal ceiling box with cloth-insulated wiring, WAGO connectors and a capped old wire"><br>
+<small>The old cloth-insulated wiring, the capped leftover from the switch loop, and the Shelly before it's tucked in.</small></p>
 
 ## Things to check in your own box
 
@@ -66,4 +60,4 @@ Once the feed hot and neutral were identified, the install matched the bench tes
 
 <!-- TODO(Anton): add a short "How it's held up" section — Wi-Fi reliability from inside the metal box, how the BLU button has been, anything you'd do differently. -->
 
-> **Safety:** this is mains voltage. Turn off the breaker, confirm the wires are dead with a tester, and if you aren't sure which conductor is which, stop and get an electrician. I'm a software engineer, not an electrician, and I had one helping on the real install.
+**Safety:** this is mains voltage. Turn off the breaker, confirm the wires are dead with a tester, and if you aren't sure which conductor is which, stop and get an electrician. I'm a software engineer, not an electrician, and I had one helping on the real install.
