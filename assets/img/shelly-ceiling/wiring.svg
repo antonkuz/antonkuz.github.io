@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="Times New Roman, Times, serif" role="img">
+<title>Shelly 1 Mini Gen4 wired in a ceiling box with no wall switch</title>
+<desc>Line hot splices to Shelly L and I. Shelly O feeds the lamp hot. Neutral splices to Shelly N and the lamp neutral. SW is left empty. A Shelly BLU RC Button talks to the relay wirelessly.</desc>
+<rect width="680" height="400" fill="#fff"/>
+<g fill="#000" font-size="15">
+<text x="40" y="203">Line (hot) in</text>
+<text x="40" y="271">Neutral in</text>
+<text x="260" y="217" text-anchor="middle">Hot splice</text>
+<text x="260" y="285" text-anchor="middle">Neutral splice</text>
+<text x="220" y="75" text-anchor="middle">BLU RC Button 4 ZB</text>
+<text x="460" y="72" text-anchor="middle" font-weight="bold">Shelly 1 Mini Gen4</text>
+<text x="396" y="104">SW (empty)</text>
+<text x="396" y="149">O (relay out)</text>
+<text x="396" y="194">I (relay in)</text>
+<text x="396" y="239">L (power)</text>
+<text x="396" y="284">N (neutral)</text>
+<text x="620" y="210" text-anchor="middle" font-weight="bold">Lamp</text>
+<text x="620" y="230" text-anchor="middle" font-size="13">socket</text>
+</g>
+<g fill="none" stroke="#000">
+<rect x="200" y="192" width="120" height="40"/>
+<rect x="200" y="260" width="120" height="40"/>
+<rect x="120" y="50" width="200" height="40"/>
+<rect x="380" y="45" width="160" height="265"/>
+<rect x="575" y="120" width="90" height="180"/>
+<g stroke-width="2">
+<line x1="40" y1="212" x2="200" y2="212"/>
+<path d="M320 205 L345 205 L345 190 L380 190"/>
+<path d="M320 222 L360 222 L360 235 L380 235"/>
+</g>
+<g stroke-width="2" stroke-dasharray="7 4">
+<line x1="40" y1="280" x2="200" y2="280"/>
+<line x1="320" y1="280" x2="380" y2="280"/>
+<path d="M260 300 L260 345 L620 345 L620 300"/>
+</g>
+<line x1="540" y1="145" x2="575" y2="145" stroke-width="4"/>
+<line x1="320" y1="70" x2="380" y2="70" stroke-dasharray="1 3"/>
+</g>
+<g font-size="14" fill="#000">
+<line x1="40" y1="378" x2="70" y2="378" stroke="#000" stroke-width="2"/><text x="78" y="383">hot</text>
+<line x1="130" y1="378" x2="160" y2="378" stroke="#000" stroke-width="4"/><text x="168" y="383">switched hot</text>
+<line x1="280" y1="378" x2="310" y2="378" stroke="#000" stroke-width="2" stroke-dasharray="7 4"/><text x="318" y="383">neutral</text>
+<line x1="400" y1="378" x2="430" y2="378" stroke="#000" stroke-dasharray="1 3"/><text x="438" y="383">wireless</text>
+</g>
+</svg>

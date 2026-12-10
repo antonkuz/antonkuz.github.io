@@ -1,0 +1,7 @@
+title: antonkuz.net
+url: https://antonkuz.net
+description: Projects and notes from Anton Kuznetsov — software, home improvement, music.
+markdown: kramdown
+permalink: /blog/:year/:title/
+exclude:
+  - README.md

@@ -1,15 +1,17 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>antonkuz.net</title>
-</head>
-<body>
-    <h1>antonkuz.net</h1>
-    <p>Under construction</p>
-    <h1>Projects</h1>
-    <ul>
-        <li><a href="https://antonkuz.net/weaving-patterns">Weaving Patterns Gallery</a></li>
-        <li><a href="https://antonkuz.net/dither-studio">Dither Studio</a></li>
-    </ul>
-</body>
-</html>
+---
+layout: default
+---
+<h1>antonkuz.net</h1>
+
+<h2>Projects</h2>
+<ul>
+<li><a href="https://antonkuz.net/weaving-patterns">Weaving Patterns Gallery</a></li>
+<li><a href="https://antonkuz.net/dither-studio">Dither Studio</a></li>
+</ul>
+
+<h2>Posts</h2>
+<ul>
+{% for post in site.posts %}
+<li>{{ post.date | date: "%Y-%m-%d" }}: <a href="{{ post.url }}">{{ post.title }}</a></li>
+{% endfor %}
+</ul>
