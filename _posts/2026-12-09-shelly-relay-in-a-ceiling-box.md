@@ -1,63 +1,77 @@
 ---
 layout: post
-title: "A smart relay in the ceiling box, no wall switch required"
-description: "Wiring a Shelly 1 Mini Gen4 directly in a ceiling junction box, for old lights whose wall switches are long gone."
+title: "A smart relay in the ceiling box for a room with no wall switch"
+description: "Wiring a Shelly 1 Mini Gen4 directly in a ceiling box to control a chandelier in a room with no wall switch."
 ---
 
-My condo is in an old triple-decker. Somewhere along the way, a previous owner removed the wall switches for a couple of ceiling lights. The wiring is still live up in the ceiling boxes, but there is nothing on the wall to turn the lights on or off.
+## Summary
 
-The obvious fixes didn't appeal to me. Smart bulbs lock you into a bulb and an app. Running a new switch leg through plaster walls is a big job. What I wanted was a switch that lives in the ceiling box itself.
+With a Shelly smart relay, I was able to control an old light that doesn't have a wall switch.
 
-Smart relays like the Shelly do exactly that, but every guide and video I found puts them behind a wall switch. I couldn't find a single write-up for the case where there is no switch at all. So here's mine.
+## The diagram for the wiring
 
-## The idea
+<p><img src="/assets/img/shelly-ceiling/wiring.svg" width="600" alt="Wiring diagram: line hot splices to Shelly L and I, Shelly O to the lamp, neutral spliced to Shelly N and the lamp; SW empty; wireless button paired to the Shelly"><br>
+<small>Terminals in the order they appear on the device: SW, O, I, L, N.</small></p>
 
-A relay doesn't care where it's mounted. It needs line (hot), neutral and a load to switch. The switch input is optional. So the relay can sit in the ceiling box, with power going in and the light hanging off its output. For control, there's a battery-powered wireless button stuck to the wall where a switch would normally be.
+## My reasons for doing this
 
-**Parts**
+Our condo is in a triple-decker originally built in 1880. In the dining room, we found a working ceiling box ready for a light to be installed, but no wall switch for it.
+
+My guess is that there used to be an old pull string chandelier a long time ago, but one of the later owners didn't want to deal with it anymore and switched to the wall lights. Those are nice but not bright enough for dining in the evening.
+
+We really wanted to hang a nice chandelier off the ceiling.
+
+## The process
+
+First, we took down the medallion. We'd assumed it was elegant old sculpted plaster. Here's Katie laughing her ass off about it upon touching it and realizing it's a plastic piece of crap.
+
+<p><img src="/assets/img/shelly-ceiling/katie-collage.jpg" alt="Five photos in a row: Katie pointing at the ceiling medallion, looking up at it laughing, reaching up to take it down, laughing, and doubled over laughing"></p>
+
+Here's what was hiding behind it:
+
+<p><img src="/assets/img/shelly-ceiling/box-open.jpg" width="300" alt="The open ceiling box under the medallion: crossbar with threaded stem, paint-covered braided wires, a crimped splice and a yellow wire nut"></p>
+
+The wiring isn't ancient knob-and-tube. I had an electrician come over to evaluate it, and he said it's modern enough, grounded, and fine for a light.
+
+The electrician helped look for a wall switch with a tone tracer and we found none. Maybe the past owner reused it for the wall lights.
+
+Changing anything about the wiring would be a pain in the ass, since our walls are lath and plaster.
+
+Simple solutions we declined that might work for others:
+
+1. Any light that takes a single standard bulb: use a smart bulb
+2. Remote-controlled lights (there are some on Amazon)
+3. Pull string lights
+
+We installed this beautiful chandelier in the end, and for us it was worth the smart relay installation effort.
+
+<p><img src="/assets/img/shelly-ceiling/chandelier.jpg" width="400" alt="The finished chandelier: gold branches hung with crystal leaves, mounted on the ceiling medallion, lit up in the green dining room"></p>
+
+## Parts
 
 | Part | Why |
 | --- | --- |
 | Shelly 1 Mini Gen4 | Small relay that fits in a ceiling box, with Wi-Fi, Bluetooth and Zigbee |
 | Shelly BLU RC Button 4 ZB | Wireless wall button, no wiring |
-| WAGO 221 lever connectors | Easy to redo splices in a crowded box |
+| WAGO 221 lever connectors | Splice more wires, more compactly, than wire nuts |
 | Porcelain keyless lamp socket + cord | For the bench test |
-
-## The one non-obvious bit: L *and* I
-
-The Shelly 1 Mini's relay is a **dry contact**. The relay closes a circuit between `I` (in) and `O` (out), and `L` only powers the Shelly's own electronics. Unlike some relays, the module doesn't feed `L` to the output internally.
-
-So hot has to go to **both** `L` and `I`. I used a 3-port WAGO with the incoming hot and two short jumpers. `O` goes to the light's hot, and the neutrals are spliced together with a jumper to `N`. `SW` stays empty.
-
-<p><img src="/assets/img/shelly-ceiling/wiring.svg" width="600" alt="Wiring diagram: line hot splices to Shelly L and I, Shelly O to the lamp, neutral spliced to Shelly N and the lamp; SW empty; wireless button paired to the Shelly"><br>
-<small>Figure 1: Wiring. Terminals in the order they appear on the device: SW, O, I, L, N.</small></p>
+| Crimp connectors + crimping tool | Crimp wires together for a secure connection |
 
 ## Bench test first
 
-Before getting on a ladder, I built the whole circuit on a table: a cord, a porcelain keyless socket, two WAGOs and the Shelly. I paired the button and checked that the light switched, that the app saw the relay, and that the button worked. It's much easier to sort out pairing or a wiring mistake at a table than with your arms over your head.
+I built a test circuit with a keyless socket. I paired the button and checked that the light switched, that the app saw the relay, and that the button worked.
 
-<p><img src="/assets/img/shelly-ceiling/bench-top.jpg" width="320" alt="Bench test from above: cord, two WAGO connectors, Shelly 1 Mini Gen4 and a porcelain lamp socket">
-<img src="/assets/img/shelly-ceiling/bench-angle.jpg" width="320" alt="Bench test at an angle, showing the jumpers from the hot WAGO into the Shelly"></p>
-
-The white wire with black tape is the cord's hot, re-marked so it's never mistaken for a neutral.
+<p><img src="/assets/img/shelly-ceiling/bench-angle.jpg" width="300" alt="Bench test at an angle, showing the jumpers from the hot WAGO into the Shelly"></p>
 
 ## The real box
 
-The ceiling was less tidy than the bench. The old metal box had more cables than I expected: the feed, a cable continuing on to another part of the circuit, and an old pair left over from the removed switch, which had already been capped off. Before anything got connected, my electrician and I worked out which conductors were which, using continuity checks and live voltage readings. Be careful with readings on a disconnected wire: a "floating" conductor can show a ghost voltage of a few volts that means nothing.
+**Safety warning**: Turn off the breaker, confirm the wires are dead with a tester.
 
-Once the feed hot and neutral were identified, the install matched the bench test, with bigger WAGOs to take the extra conductors.
+The ceiling was less tidy than the bench. I had to switch to bigger WAGOs.
 
-<p><img src="/assets/img/shelly-ceiling/ceiling-box.jpg" width="400" alt="Shelly 1 Mini Gen4 hanging from an old metal ceiling box with cloth-insulated wiring, WAGO connectors and a capped old wire"><br>
-<small>The old cloth-insulated wiring, the capped leftover from the switch loop, and the Shelly before it's tucked in.</small></p>
+<p><img src="/assets/img/shelly-ceiling/ceiling-box.jpg" width="300" alt="Shelly 1 Mini Gen4 hanging from an old metal ceiling box, with WAGO connectors and a capped old wire"><br>
+<small>Ignore the wire with the orange cap, that's a dead one from the old owner.</small></p>
 
-## Things to check in your own box
+## How it's held up
 
-- **Neutral.** Ceiling boxes almost always have one, but confirm it. Without a neutral you need a no-neutral relay instead, like the Shelly 1L.
-- **Room.** Ceiling boxes are often shallow. The Mini variants exist for this reason, and an extension ring can buy you depth.
-- **Old wiring.** Cloth insulation gets brittle. Bend it as little as you can and look closely before reusing it.
-- **Metal box, wireless device.** A steel box can weaken Wi-Fi. Keep the Shelly near the open side of the box if you can.
-- **Ratings.** The Shelly 1 Mini Gen4 is rated 8 A. That's plenty for lighting, but check it against your load.
-
-<!-- TODO(Anton): add a short "How it's held up" section — Wi-Fi reliability from inside the metal box, how the BLU button has been, anything you'd do differently. -->
-
-**Safety:** this is mains voltage. Turn off the breaker, confirm the wires are dead with a tester, and if you aren't sure which conductor is which, stop and get an electrician. I'm a software engineer, not an electrician, and I had one helping on the real install.
+Both the BLU button and the Wi-Fi connect to the Shelly no problem despite the metal box.
