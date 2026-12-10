@@ -75,3 +75,6 @@ The ceiling was less tidy than the bench. I had to switch to bigger WAGOs.
 ## How it's held up
 
 Both the BLU button and the Wi-Fi connect to the Shelly no problem despite the metal box.
+
+<p><img src="/assets/img/shelly-ceiling/wall-button.jpg" width="250" alt="The Shelly BLU RC Button 4 ZB mounted on the wall where a light switch would be"><br>
+<small>The wireless button on the wall, where a switch would normally go.</small></p>
