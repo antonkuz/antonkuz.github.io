@@ -17,7 +17,7 @@ With a Shelly smart relay, I was able to control an old light that doesn't have 
 
 Our condo is in an old triple-decker. In the dining room, we found a working ceiling box ready for a light to be installed, but no wall switch for it.
 
-My guess is that there used to be an old pull string chandelier a long time ago, but one of the later owners didn't want to deal with it anymore and switched to the wall lights. Those are nice but not bright enough for dining in the evening.
+My guess is that there used to be an old pull-chain chandelier a long time ago, but one of the later owners didn't want to deal with it anymore and switched to the wall lights. Those are nice but not bright enough for dining in the evening.
 
 We really wanted to hang a nice chandelier off the ceiling.
 
@@ -33,15 +33,13 @@ Here's what was hiding behind it:
 
 The wiring isn't ancient knob-and-tube. I had an electrician come over to evaluate it, and he said it's modern enough, grounded, and fine for a light.
 
-The electrician helped look for a wall switch with a tone tracer and we found none. It must've been a pull-chain light.
-
 Changing anything about the wiring would be a pain in the ass, since our walls are lath and plaster.
 
 Simple solutions we declined that might work for others:
 
 1. Any light that takes a single standard bulb: use a smart bulb
 2. Remote-controlled lights (there are some on Amazon)
-3. Pull string lights
+3. Pull-chain light
 
 We installed this beautiful chandelier in the end, and for us it was worth the smart relay installation effort.
 
