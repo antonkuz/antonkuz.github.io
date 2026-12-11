@@ -33,7 +33,7 @@ Here's what was hiding behind it:
 
 The wiring isn't ancient knob-and-tube. I had an electrician come over to evaluate it, and he said it's modern enough, grounded, and fine for a light.
 
-The electrician helped look for a wall switch with a tone tracer and we found none. Maybe the past owner reused it for the wall lights.
+The electrician helped look for a wall switch with a tone tracer and we found none. It must've been a pull-chain light.
 
 Changing anything about the wiring would be a pain in the ass, since our walls are lath and plaster.
 
