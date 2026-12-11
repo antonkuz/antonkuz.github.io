@@ -78,8 +78,3 @@ Both the BLU button and the Wi-Fi connect to the Shelly no problem despite the m
 
 <p><img src="/assets/img/shelly-ceiling/wall-button.jpg" width="250" alt="The Shelly BLU RC Button 4 ZB mounted on the wall where a light switch would be"><br>
 <small>The wireless button on the wall, where a switch would normally go.</small></p>
-
-<!-- TODO(Anton): add the Reddit thread URL below and remove the comment markers to show this line.
-<hr>
-<p>Questions or comments? Let's discuss it <a href="REDDIT_URL">on Reddit</a>.</p>
--->
